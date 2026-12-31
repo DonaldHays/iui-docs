@@ -5,6 +5,6 @@ Placeholder for documentation landing page.
 
 ```lua
 function love.load()
-	print("Testing a LUA block")
+	print("Testing a Lua block")
 end
 ```
